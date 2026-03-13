@@ -1,0 +1,23 @@
+package associacao.unaria;
+
+public class Pessoa {
+
+    private String nome;
+    private Pessoa amigo;
+
+    public Pessoa(String nome) {
+        this.nome = nome;
+    }
+
+    public void adicionarAmigo(Pessoa amigo) {
+        this.amigo = amigo;
+    }
+
+    public void mostrarAmigo() {
+        if (amigo != null) {
+            System.out.println(nome + " é amigo de " + amigo.nome);
+        } else {
+            System.out.println(nome + " não tem amigo cadastrado.");
+        }
+    }
+}
